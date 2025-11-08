@@ -1,0 +1,105 @@
+.ramaisList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+  justify-content: center;
+  padding: 8px;
+}
+
+.ramais-card {
+  list-style: none;
+  border-radius: 12px;
+  width: 400px;
+  background-color: #ea6a15;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.ramais-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/*.ramais-card-title {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}*/
+
+.ramais-card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 16px;
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ramais-card-list {
+  font-weight: bold;
+  background-color: #ffffff;
+  color: #333;
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.6;
+  border-radius: 0 0 12px 12px;
+}
+
+
+.ramais-card-list b {
+  color: #118a35;
+}
+
+
+
+/*.ramais-card-item {
+  margin: 4px 0;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+  font-size: 18px;
+}*/
+
+.ramais-card-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4px 0;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+  font-size: 18px;
+}
+
+.setor {
+  color: #118a35;
+}
+
+.ramal-numero {
+  color: #333;
+  font-weight: bold;
+  font-family: monospace;
+  min-width: 60px;
+  text-align: left;
+}
+
+
+
+.titulo-setor {
+  text-align: left;
+  flex: 1;
+}
+
+.titulo-numero {
+  text-align: left;
+  min-width: 60px;
+}
+

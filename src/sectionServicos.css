@@ -1,0 +1,10 @@
+.linkIcone {
+  text-decoration: none;
+  text-align: center;
+  color: inherit;
+}
+
+.item-icon {
+    display: flex;
+}
+
